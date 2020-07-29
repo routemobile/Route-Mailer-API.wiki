@@ -20,7 +20,7 @@ Use Postman for API for import and run the collection
 ***
 
 ###API Type
-**Sending single email to single recipient 
+**Sending single email to single recipient
 **Sending a single email to a single recipient with a CC
 **Sending a single email to a single recipient with a CC and a BCC
 **Sending a same email to multiple recipient 
