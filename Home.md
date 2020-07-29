@@ -20,17 +20,17 @@ Use Postman for API for import and run the collection
 ***
 
 ###API Type
-**Sending single email to single recipient
-**Sending a single email to a single recipient with a CC
-**Sending a single email to a single recipient with a CC and a BCC
-**Sending a same email to multiple recipient 
-**Sending a single email to a single recipient with multiple CCs/ BCCs
-**Sending two different emails to two different groups of recipients
-**Sending emails using templates
+* Sending single email to single recipient
+* Sending a single email to a single recipient with a CC
+* Sending a single email to a single recipient with a CC and a BCC
+* Sending a same email to multiple recipient 
+* Sending a single email to a single recipient with multiple CCs/ BCCs
+* Sending two different emails to two different groups of recipients
+* Sending emails using templates
 
 ### Commercials
-**Email Submission without attachment
-**Email attachment 
+* Email Submission without attachment
+* Email attachment 
 * The fee remains the same whether its text or HTML messages
 
 *** 
